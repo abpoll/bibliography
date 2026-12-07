@@ -1,9 +1,29 @@
+% FIELDS USED BY generate_clas_cv.py (the CLAS Standard CV). Biber and BibTeX ignore
+% them, so the LaTeX CV is unaffected.
+%
+% contribution = {lead}       one value per article and preprint (reports and comments get none)
+% lead       you led the work                              prints *
+% senior     senior author (supervised or directed it)     prints *
+% secondary  secondary contribution                        prints **
+% equal      equal contribution                            prints ***
+% minor      minor contribution                            prints ****
+% Each entry gets exactly one value, describing YOUR contribution. The CV prints the marker
+% before the author list. A missing value shows as a yellow [TODO: *] in the Word CV.
+%
+% advisedgrad / advisedpostdoc / advisedundergrad = {Last, First and Last, First}
+% People on the author list whom you advised (grad students, postdocs, undergraduates).
+% The CV underlines them and prints a legend. A surname (and first initial, if given)
+% matching an author is enough, so {Sarazen, Elaine} underlines 'Sarazen, E.'.
+%
+% repo = {https://...}        code or data archive; the CV lists it under Software and Data.
+
 @UNPUBLISHED{Bhaduri2026-popuncertainty,
   title    = "Flood Risk is Driven by Complex Combinations of Human and Hazard Uncertainties",
   author   = "Bhaduri, Parin and Pollack, Adam and Son, Youngjun and Yoon, Jim and Daniel, Brent and Srikrishnan, Vivek",
   url = "https://ssrn.com/abstract=6701898",
   month    =  may,
   year     =  2026,
+  contribution = {secondary}
 }
 
 @article{gourevitch_managing_2026,
@@ -20,11 +40,14 @@
 	year = {2026},
 	keywords = {Q54, Q58, R28, R31},
 	pages = {000--000},
-  open = {true}
+  open = {true},
+  contribution = {equal}
 }
 
 
 @UNPUBLISHED{Pollack2025-nsi,
+  advisedundergrad = {Sarazen, Elaine},
+  contribution = {lead},
   title    = "Unrefined national building inventories can mislead risk assessments and decisions",
   author   = "Pollack, Adam B and Benedict, James B and Deb, Mithun and Doss-Gollin, James
               and Judi, Dave and Lehman, William and Lutz, Nicholas and Reesman, Cade
@@ -53,10 +76,12 @@
 	annote = {e2025EF007538 2025EF007538},
   open      = {true},
   repo    = {https://github.com/prabhat-hegde/BeachNourishmentvsMangedRetreat},
-  preprint = {https://papers.ssrn.com/abstract=5410803}
+  preprint = {https://papers.ssrn.com/abstract=5410803},
+  contribution = {secondary}
 }
 
 @ARTICLE{Pollack2025-unsafe,
+  contribution = {lead},
   title     = "{UNSAFE}: An {UNcertain} Structure And Fragility Ensemble
                framework for property-level flood risk estimation",
   author    = "Pollack, Adam and Doss-Gollin, James and Srikrishnan, Vivek and
@@ -127,10 +152,12 @@
   issn      = "1753-318X",
   open      = {true},
   repo    = {https://zenodo.org/records/14284085},
-  language  = "en"
+  language  = "en",
+  contribution = {secondary}
 }
 
 @article{pollack_unlocking_2026,
+  contribution = {lead},
 	title = {Unlocking the benefits of transparent and reusable science for climate risk management},
 	volume = {123},
 	url = {http://dx.doi.org/10.1073/pnas.2422157123},
@@ -149,6 +176,7 @@
 
 
 @ARTICLE{Pollack2025-ve,
+  contribution = {lead},
   title     = "Funding rules that promote equity in climate adaptation outcomes",
   author    = "Pollack, Adam B and Santamaria-Aguilar, Sara and Maduwantha,
                Pravin and Helgeson, Casey and Wahl, Thomas and Keller, Klaus",
@@ -173,6 +201,7 @@
 }
 
 @ARTICLE{Pollack2024-so,
+  contribution = {lead},
   title     = "Developing more useful equity measurements for flood-risk
                management",
   author    = "Pollack, Adam B and Helgeson, Casey and Kousky, Carolyn and
@@ -218,6 +247,7 @@
 }
 
 @ARTICLE{Pollack2023-hl,
+  contribution = {lead},
   title    = "Potential Benefits in Remapping the Special Flood Hazard Area:
               Evidence from the {U.S}. Housing Market",
   author   = "Pollack, Adam B and Wrenn, Douglas H and Nolte, Christoph and
@@ -294,7 +324,8 @@
   doi       = "10.3368/le.100.1.102122-0090R",
   open      = {true},
   alpha = {true},
-  preprint  = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3900806}
+  preprint  = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3900806},
+  contribution = {equal}
 }
 
 @ARTICLE{Hennighausen2023-lm,
@@ -326,10 +357,12 @@
   keywords  = "Flood insurance; Real estate markets; Policy reform;my-papers",
   issn      = "1051-1377",
   alpha = {true},
-  doi       = "10.1016/j.jhe.2023.101953"
+  doi       = "10.1016/j.jhe.2023.101953",
+  contribution = {equal}
 }
 
 @UNPUBLISHED{Pollack2022-op,
+  contribution = {lead},
   title    = "New Empirical Models for Flood Loss Prediction and Implications
               for the Coterminous United States",
   author   = "Pollack, Adam and Wing, Ian Sue and Pinter, Nicholas and Nolte,
@@ -348,7 +381,7 @@
               Cleveland, Cutler J",
   year     =  2019,
   url      = "https://www.boston.gov/sites/default/files/file/2020/08/CFB_Technical_Summary_190514_0.pdf",
-  keywords = "my-papers"
+  keywords = "my-papers",
 }
 
 @TECHREPORT{Walsh2019-om,
@@ -357,7 +390,7 @@
               Pollack, Adam and Cleveland, Cutler J",
   year     =  2019,
   url      = "https://www.boston.gov/sites/default/files/file/2020/08/CFB_Energy_Technical_Report_190514_0.pdf",
-  keywords = "my-papers"
+  keywords = "my-papers",
 }
 
 % The entry below contains non-ASCII chars that could not be converted
@@ -372,7 +405,7 @@
   publisher = "open.bu.edu",
   year      =  2019,
   url       = "https://open.bu.edu/handle/2144/39215",
-  keywords  = "my-papers"
+  keywords  = "my-papers",
 }
 
 % The entry below contains non-ASCII chars that could not be converted
@@ -387,7 +420,7 @@
   publisher = "open.bu.edu",
   year      =  2019,
   url       = "https://open.bu.edu/handle/2144/39213",
-  keywords  = "my-papers"
+  keywords  = "my-papers",
 }
 
 @ARTICLE{Gourevitch2023-vm,
@@ -428,7 +461,8 @@
   issn      = "1758-678X",
   doi       = "10.1038/s41558-023-01594-8",
   alpha = {true},
-  open      = {true}
+  open      = {true},
+  contribution = {equal}
 }
 
 @ARTICLE{Castigliego2021-mu,
@@ -474,10 +508,12 @@
   keywords = "Emissions; Life cycle assessment; Planning; Zero waste;my-papers",
   issn     = "0956-053X, 1879-2456",
   pmid     = "33773366",
-  doi      = "10.1016/j.wasman.2021.02.026"
+  doi      = "10.1016/j.wasman.2021.02.026",
+  contribution = {secondary}
 }
 
 @ARTICLE{Pollack2022-cf,
+  contribution = {lead},
   title     = "Increasing storm risk, structural defense, and house prices in
                the Florida Keys",
   author    = "Pollack, Adam B and Kaufmann, Robert K",
@@ -511,6 +547,7 @@
 }
 
 @ARTICLE{Pollack2022-yu,
+  contribution = {lead},
   title     = "Aggregation bias and its drivers in large scale flood loss
                estimation: A Massachusetts case study",
   author    = "Pollack, Adam B and Sue Wing, Ian and Nolte, Christoph",
@@ -559,5 +596,5 @@
              and Santamaria Aguilar, Sara",
   url     = "https://coastalhub.org/wp-content/uploads/2023/05/230301-Final-Letter-on-HATS.pdf",
   month   = mar,
-  year    = 2023
+  year    = 2023,
 }
